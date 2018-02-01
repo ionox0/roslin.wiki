@@ -80,7 +80,7 @@ gzip reverted_R2_clipping-reversed.fastq
 
 
 
-# Here are what the intermediate files should look like at each step during the process:
+### Here are what the intermediate files should look like at each step during the process:
 
 Original fastqs and samplesheet
 ```
